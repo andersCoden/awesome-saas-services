@@ -49,6 +49,8 @@ As always, please feel free to make Pull Requests to add additional offerings th
 
 [GitLab Pipelines by puzl.cloud](https://gitlab-pipelines.puzl.cloud/) - Run your GitLab CI/CD faster and cheaper. Focus on CI/CD workflows while we handle your GitLab runners and pipeline jobs.
 
+[Dorca Cloud](https://dorca.dev) - German PaaS, deploy apps from your terminal, Git, SDK or MCP to a live URL in ~3 minutes; no Git or Kubernetes required, EU data residency / GDPR, from €6/month with starting credit and no card required.
+
 ## Sales
 
 [HubSpot](https://www.hubspot.com) - Generate leads, close deals & manage your pipeline with the Hubspot growth stack.
